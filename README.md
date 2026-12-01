@@ -1,6 +1,6 @@
 # UniVL: Unified Vision-Language Embedding for Spatially Grounded Contextual Image Generation
 
-**NeurIPS 2026** · [Paper (arXiv:2605.21611)](https://arxiv.org/abs/2605.21611)
+**NeurIPS 2026** · [Paper (arXiv:2605.21611)](https://arxiv.org/abs/2605.21611) · [Project page](https://pwang.pw/univl)
 
 ![UniVL: existing methods use separate image and text encoders; UniVL reads one image with the label written inside the mask](assets/teaser.png)
 
